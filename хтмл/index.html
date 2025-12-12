@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Концерты</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+    <div class="container">
+      <a class="navbar-brand" href="#"><span class="logo">🅰️</span> КудаПойти</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <button id="download-btn" class="btn btn-custom ms-2">Загрузить</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main content -->
+  <main class="container my-4">
+    <h1 class="page-title text-center mb-4">Афиша концертов</h1>
+
+    <div class="row g-4 justify-content-start">
+
+      <!-- Карточка 1 -->
+      <div class="col-12 col-sm-6 col-lg-4 d-flex">
+        <div class="card concert-card h-100">
+          <div class="card-img-wrapper">
+            <img src="https://avatars.mds.yandex.net/i?id=fcdf091c1ef12e1f3ea92215d3969e18_l-5879848-images-thumbs&n=13" alt="GUF">
+          </div>
+          <div class="movie-type badge">Рэп</div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">GUF — Прощальный тур</h5>
+            <p class="card-text flex-grow-1">
+              Прощальный тур Алексея Долматова в 10+ городах России и ближнего зарубежья. Большая программа и специальные гости.
+            </p>
+            <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#modal1">Подробнее</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Карточка 2 -->
+      <div class="col-12 col-sm-6 col-lg-4 d-flex">
+        <div class="card concert-card h-100">
+          <div class="card-img-wrapper">
+            <img src="https://avatars.mds.yandex.net/i?id=5832d3c9a2b857613f270ce5dfb3ccf6_l-10263526-images-thumbs&n=13" alt="Щелкунчик">
+          </div>
+          <div class="movie-type badge">Балет</div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Балет «Щелкунчик»</h5>
+            <p class="card-text flex-grow-1">
+              Классический балет Петра Ильича Чайковского по мотивам сказки Гофмана в постановке Мариинского театра.
+            </p>
+            <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#modal2">Подробнее</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Карточка 3 -->
+      <div class="col-12 col-sm-6 col-lg-4 d-flex">
+        <div class="card concert-card h-100">
+          <div class="card-img-wrapper">
+            <img src="https://img.muz-tv.ru/m/storage/images/tv_programs/normal/PIKfO5QWGghDxysSvEboFTyqqUoP1GJkxoOtyIko.jpg@940x529_0000000_166205934f322d4fc18a2b526b659050d7ed6201.webp" alt="Муз-ТВ">
+          </div>
+          <div class="movie-type badge">Вечеринка</div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Танцы! Ёлка! Муз-ТВ!</h5>
+            <p class="card-text flex-grow-1">
+              Новогодняя дискотека с лучшими хитами уходящего года. Яркое шоу в традициях МУЗ-ТВ с любимыми артистами.
+            </p>
+            <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#modal3">Подробнее</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Карточка 4 -->
+      <div class="col-12 col-sm-6 col-lg-4 d-flex">
+        <div class="card concert-card h-100">
+          <div class="card-img-wrapper">
+            <img src="https://avatars.mds.yandex.net/get-afishanew/4395007/1917ee849c750b9f01aa9f7cd9dc1517/orig" alt="Агутин">
+          </div>
+          <div class="movie-type badge">Эстрада</div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Леонид Агутин</h5>
+            <p class="card-text flex-grow-1">
+              Авторский вечер народного артиста России. Джазовые и блюзовые композиции в уникальном исполнении.
+            </p>
+            <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#modal4">Подробнее</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Карточка 5 -->
+      <div class="col-12 col-sm-6 col-lg-4 d-flex">
+        <div class="card concert-card h-100">
+          <div class="card-img-wrapper">
+            <img src="https://avatars.mds.yandex.net/i?id=1e50018ce2fb17177123e894d07916e3_l-4876323-images-thumbs&n=13" alt="джаз">
+          </div>
+          <div class="movie-type badge">Мюзикл</div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">В джазе только девушки</h5>
+            <p class="card-text flex-grow-1">
+              Музыкальная комедия по культовому фильму. Друзья скрываются от мафии в женском джаз-бэнде.
+            </p>
+            <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#modal5">Подробнее</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-custom py-4 mt-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p class="author-name mb-0">Колегова Дарья Алексеевна</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a href="https://github.com/" class="github-btn" target="_blank">
+            <i class="fab fa-github me-1"></i>GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальные окна -->
+  <!-- Modal 1 -->
+  <div class="modal fade" id="modal1" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">GUF - Прощальный тур</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://avatars.mds.yandex.net/i?id=fcdf091c1ef12e1f3ea92215d3969e18_l-5879848-images-thumbs&n=13" class="img-fluid rounded mb-3" alt="GUF">
+          <p>Никакого гламура, только чистый хип-хоп и оголенные нервы. Прощальный тур <span class="text-primary" data-bs-toggle="popover" data-bs-target="focus" title="GUF" data-bs-content="Алексей Сергеевич Долматов (псевдоним — Гуф, Guf) — российский рэп-исполнитель, сооснователь и участник группы CENTR. ">Гуфа</span> — это был марафон хитов, которые подняли российский рэп с колен. Сцена, микрофон, толпа — и больше ничего.</p>
+          <p><strong>Дата:</strong> 13 декабря 2025</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2 -->
+  <div class="modal fade" id="modal2" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Балет «Щелкунчик»</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://avatars.mds.yandex.net/i?id=5832d3c9a2b857613f270ce5dfb3ccf6_l-10263526-images-thumbs&n=13" class="img-fluid rounded mb-3" alt="Щелкунчик">
+          <p>«Щелкунчик» — это билет в мир рождественского чуда. С первых минут спектакль окутывает теплом и магией: битва с мышами, превращение уродливого Щелкунчика в прекрасного Принца и путешествие в конфетное королевство. Идеальный балет для того, чтобы погрузиться в праздник и уйти с ощущением, что волшебство возможно.</p>
+          <p><strong>Дата:</strong> 2-7 января 2026</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3 -->
+  <div class="modal fade" id="modal3" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Танцы! Ёлка! Муз-ТВ!</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://img.muz-tv.ru/m/storage/images/tv_programs/normal/PIKfO5QWGghDxysSvEboFTyqqUoP1GJkxoOtyIko.jpg@940x529_0000000_166205934f322d4fc18a2b526b659050d7ed6201.webp" class="img-fluid rounded mb-3" alt="Муз-ТВ">
+          <p>Вас ждет незабываемая ночь, где на одной сцене соберутся самые популярные артисты страны, чтобы подарить вам море эмоций и хитов, которые целый год возглавляли чарты. Мы создадим настоящее новогоднее настроение вместе с вами! 
+            Новогодняя вечеринка МУЗ-ТВ — это официальный старт самого волшебного праздника!</p>
+            <p><strong>Дата:</strong> 31 декабря 2025</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4 -->
+  <div class="modal fade" id="modal4" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Леонид Агутин</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://avatars.mds.yandex.net/get-afishanew/4395007/1917ee849c750b9f01aa9f7cd9dc1517/orig" class="img-fluid rounded mb-3" alt="Агутин">
+          <p>Погрузитесь в атмосферу джаза, босса-новы и вечной романтики! Леонид Агутин приглашает на большой сольный концерт, где прозвучат все хиты — от «Голоса высоких тонах» до «Кого не стоило бы ждать». Услышьте живой рояль, фирменный вокал и почувствуйте настроение настоящей музыки.</p>
+          <p><strong>Дата:</strong> 25 декабря 2025</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5 -->
+  <div class="modal fade" id="modal5" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">В джазе только девушки</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://avatars.mds.yandex.net/i?id=1e50018ce2fb17177123e894d07916e3_l-4876323-images-thumbs&n=13" class="img-fluid rounded mb-3" alt="В джазе только девушки">
+          <p>Они бежали от мафии, а попали в адский джаз! Культовая комедия теперь в формате зажигательного <span class="text-primary" data-bs-toggle="popover" data-bs-target="focus" title="Мюзикл" data-bs-content="музыкально-театральный сценический жанр, сочетающий музыку, вокал, танец и драматическое действие. Изначально жанр назывался musical comedy — «музыкальная комедия», мюзикл — сокращённый вариант названия.">мюзикла</span>! Друзья в чулках и на каблуках, невероятные перевоплощения и хит на хите — готовьтесь хохотать до слёз!</p>
+          <p><strong>Дата:</strong> 3-6 декабря 2025</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!-- Toast уведомление -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="download-toast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header">
+        <i class="fas fa-spinner fa-spin me-2"></i>
+        <strong class="me-auto">Загрузка</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+      </div>
+      <div class="toast-body">
+        Эта функция ещё недоступна
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
