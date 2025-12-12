@@ -47,7 +47,7 @@
         <div class="mb-3">
             <label for="date" class="form-label">Дата концерта</label>
             <input type="date" class="form-control" id="date" name="date"
-                   value="{{ old('date', \Carbon\Carbon::parse($concert->getRawOriginal('date'))->format('Y-m-d')) }}" required>
+                value="{{ old('date', \Carbon\Carbon::parse($concert->getRawOriginal('date'))->format('Y-m-d')) }}" required>
         </div>
 
         <!-- Изображение -->

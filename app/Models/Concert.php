@@ -21,8 +21,13 @@ class Concert extends Model
         'date'
     ];
 
-    // Мутаторы для даты (чтобы возвращалась в удобном формате)
     protected $dates = ['date'];
+
+     // Мутатор для даты концерта. Преобразует любое значение в формат Y-m-d перед сохранением в базу
+    public function setDateAttribute($value)
+    {
+        $this->attributes['date'] = Carbon::parse($value)->format('Y-m-d');
+    }
 
     public function getDateAttribute($value)
     {
